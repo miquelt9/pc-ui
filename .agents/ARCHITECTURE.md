@@ -28,3 +28,5 @@
 Published `files` are `dist` and `src`. `sideEffects` is CSS only.
 
 Static sites copy or CDN-link `pc-ui.css` and use `.pc-*` classes. Bundled apps import the CSS and, if they want, the React components. The consumer checklist is in [AGENTS.md](../AGENTS.md).
+
+The gallery site in `site/` is a Vite consumer of this package. It is not published. Run it with `npm run site:dev`.

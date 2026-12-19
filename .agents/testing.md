@@ -10,4 +10,4 @@ The suite checks three things that stay stable without a visual pass:
 
 No browser or screenshot harness. Visual chrome stays in CSS.
 
-CI is `.github/workflows/ci.yml`: pull requests and pushes to `main` run `npm ci` (which builds via `prepare`) and then `npm test`.
+CI is `.github/workflows/ci.yml`: pull requests and pushes to `main` run `npm ci` (which builds via `prepare`), `npm test`, and `npm run site:build`.

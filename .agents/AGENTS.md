@@ -31,4 +31,4 @@ Link those files. Do not paste the token catalog or chrome behavior into a new n
 
 ## Verify
 
-`npm test` runs Vitest. CI (`.github/workflows/ci.yml`) runs `npm ci` (which builds via `prepare`) and then `npm test` on pull requests and on pushes to `main`. Details: [testing.md](./testing.md).
+`npm test` runs Vitest. CI (`.github/workflows/ci.yml`) runs `npm ci` (which builds via `prepare`), `npm test`, and `npm run site:build` on pull requests and on pushes to `main`. Local gallery: `npm run site:dev`. Details: [testing.md](./testing.md).

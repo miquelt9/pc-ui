@@ -1,0 +1,136 @@
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+}
+
+.gallery-start-wrap {
+  position: relative;
+}
+
+.gallery-start-menu {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 4px);
+  z-index: 20;
+  max-height: min(70vh, 480px);
+  overflow: auto;
+}
+
+.gallery-catalog {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  background: var(--pc-window-body-bg);
+}
+
+.gallery-catalog-group {
+  padding: 8px 8px 2px;
+  font-size: var(--pc-font-size-xs, 0.75rem);
+  color: var(--pc-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.gallery-catalog-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  color: var(--pc-text-main);
+  font: inherit;
+  font-size: var(--pc-font-size-sm, 0.875rem);
+  padding: 4px 12px;
+  cursor: pointer;
+}
+
+.gallery-catalog-item:hover,
+.gallery-catalog-item:focus-visible {
+  background: var(--pc-button-hover-bg);
+  outline: var(--pc-focus-ring);
+  outline-offset: -2px;
+}
+
+.gallery-catalog-item[aria-current="page"] {
+  background: var(--pc-titlebar-bg);
+  color: var(--pc-titlebar-text);
+}
+
+.gallery-preview {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pc-space-4, 12px);
+}
+
+.gallery-preview h2 {
+  margin: 0;
+  font-size: var(--pc-font-size-md, 1rem);
+}
+
+.gallery-hint {
+  margin: 0;
+  font-size: var(--pc-font-size-xs, 0.75rem);
+  color: var(--pc-text-muted);
+}
+
+.gallery-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pc-space-3, 8px);
+}
+
+.gallery-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--pc-space-3, 8px);
+  align-items: center;
+}
+
+.gallery-label {
+  font-size: var(--pc-font-size-sm, 0.875rem);
+  color: var(--pc-text-muted);
+}
+
+.gallery-mini-desktop {
+  min-height: 180px;
+  padding: var(--pc-space-4, 12px);
+}
+
+.gallery-mini-split {
+  height: 180px;
+  border: 2px solid var(--pc-bevel-dark);
+}
+
+.gallery-empty {
+  padding: var(--pc-space-5, 16px);
+  color: var(--pc-titlebar-text);
+}
+
+.pc-desktop--tiled > .pc-taskbar {
+  flex-wrap: wrap;
+}
+
+.pc-taskbar-clock {
+  white-space: nowrap;
+}
+
+@media (max-width: 800px) {
+  .pc-taskbar-item {
+    max-width: 7.5rem;
+  }
+
+  .gallery-theme-btn {
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+}
+
+.gallery-theme-btn {
+  font-size: 0.8rem;
+}
+
+.gallery-scene-split {
+  min-height: 220px;
+}

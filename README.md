@@ -108,6 +108,17 @@ import {
 
 `Desktop tiled` + `Split` + `Window fill` for multi-pane layouts. `Modal` is a confirmation dialog. `ContentModal` is a free-form dialog (`Overlay` + `Window`). `OverflowMenu` is the portaled "more" menu. Details: [.agents/chrome.md](./.agents/chrome.md).
 
+## Gallery
+
+Live component previews live in the Win9x gallery site:
+
+```bash
+npm install
+npm run site:dev
+```
+
+`npm run site:build` writes a static build to `site/dist/`. Vanilla HTML still works from [`examples/kitchen-sink.html`](examples/kitchen-sink.html).
+
 ## Develop
 
 ```bash

@@ -810,11 +810,10 @@
   display: flex;
   flex-wrap: wrap;
   gap: 2px;
-  margin: 0;
+  margin: 0 0 -2px;
   padding: 0 4px;
   list-style: none;
   position: relative;
-  z-index: 1;
 }
 
 .pc-tab {
@@ -834,6 +833,7 @@
   user-select: none;
   position: relative;
   top: 2px;
+  z-index: 0;
 }
 
 .pc-tab:hover {
@@ -865,6 +865,7 @@
   border-right: solid 2px var(--pc-bevel-dark);
   box-shadow: 2px 2px 0 var(--pc-bevel-shadow);
   position: relative;
+  z-index: 1;
 }
 
 /* Progress Bar */
@@ -1064,6 +1065,7 @@
 .pc-window--modal-warning > .pc-window-content,
 .pc-window--modal-danger > .pc-window-content {
   flex-direction: row;
+  flex-wrap: wrap;
   align-items: flex-start;
 }
 
@@ -1075,7 +1077,8 @@
 
 .pc-window--modal-warning > .pc-window-content > .pc-modal-actions,
 .pc-window--modal-danger > .pc-window-content > .pc-modal-actions {
-  margin-left: calc(var(--pc-modal-icon-size) + var(--pc-space-4, 12px));
+  flex-basis: 100%;
+  margin-left: 0;
 }
 
 .pc-modal-actions {
@@ -1220,12 +1223,11 @@
   justify-content: center;
   padding-left: 0.5rem;
   padding-right: 0.5rem;
-  aspect-ratio: 1 / 1;
   box-sizing: border-box;
+  min-height: calc(1lh + 8px + 4px);
 }
 
 .pc-overflow-menu-trigger--labeled {
-  aspect-ratio: auto;
   gap: 0.375rem;
   padding-left: 0.625rem;
   padding-right: 0.75rem;
